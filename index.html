@@ -25,7 +25,51 @@
 </head>
 <body>
 
-  <h1>Yuanjian Wu</h1>
+  <div>
+    <div>Prompt of constucting "point-visual-cot datasets" </div>
+    <div>Input: question, prompt, image, groundtruth</div>
+    <div>Output: reasoning step (cot)</div>
+    <div>
+      <div>Example:</div>
+      <div id = "prompt">Prompt:</div>
+      <p>System Prompt:
+You are an expert visual reasoner. Given an image, question, and its correct answer, please produce a detailed step-by-step reasoning process that connects the image evidence to the answer.
+
+Each reasoning step must mention the relevant visual objects and describe them inside <point> tags.
+
+`Keep the structure strict: <think>...</think> for reasoning, <answer>...</answer> for final answer.
+
+`Avoid referring to “the image” or “this picture”, describe directly the objects.
+
+`The reasoning must be self-consistent and factual.</div>
+    </p>
+    <p>
+      Input: 
+      Image: [bar_chart.png]
+Question: Which country has the highest GDP in 2020?
+Answer: United States
+
+    </p>
+    <p>Output:
+    &lt;think&gt;
+  &lt;step&gt;
+    &lt;point&gt;Each country is represented by a colored bar along the X-axis&lt;/point&gt;.
+    The height of the bar represents the GDP value.
+  &lt;/step&gt;
+  &lt;step&gt;
+    &lt;point&gt;The bar labeled 'United States'&lt;/point&gt; is the tallest among all.
+  &lt;/step&gt;
+  &lt;step&gt;
+    Thus, the &lt;point&gt;United States&lt;/point&gt; has the highest GDP in 2020.
+  &lt;/step&gt;
+&lt;/think&gt;
+&lt;answer&gt;United States&lt;/answer&gt;
+
+    
+    </p>
+
+  </div>
+  <!-- <h1>Yuanjian Wu</h1>
 
   <p>
     <strong>Education</strong><br>
@@ -70,7 +114,7 @@
   <ul>
     <li>AFAM: Adaptive Face Aging with Multimodal Large Models. <em>ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)</em>, CCF B, Yuanjian Wu et al., 2024.</li>
     <li>Tree-structured token pruning strategy for spatio-temporal fine-grained retrieval. <em>Journal of Computer Science and Technology (JCST)</em>, CCF B.</li>
-  </ul>
+  </ul> -->
 
 </body>
 </html>
